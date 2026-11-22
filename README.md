@@ -8,6 +8,10 @@ GenOlympiad is a benchmark of 801 hard text prompts for text-to-image models. Ea
 
 ## News
 
+[2026/11/22] Added **Gemini 4 Neon**: **40.6 Strict / 56.8 Relaxed**
+
+[2026/11/21] Added **GPT-6.2 Sol**: **33.6 Strict / 47.4 Relaxed** and **GPT-6.2 Astra**: **29.5 Strict / 41.5 Relaxed**
+
 [2026/11/20] Added **Qwen3.8-Max**: **31.8 Strict / 43.8 Relaxed**
 
 [2026/11/18] Added **Qwen4-Max**: **38.2 Strict / 54.4 Relaxed**
@@ -37,6 +41,7 @@ New entries from the November 17 export use the scored-task denominator (`strict
 | **Coding Models** | | | | | | | | | | |
 | Kimi K3.1 Pro | 73.8 | 47.6 | 47.5 | 22.9 | 32.9 | 51.4 | 32.4 | 57.4 | 28.9 | 44.5 |
 | DeepSeek V4.1 Flash | 64.4 | 40.8 | 46.2 | 20.0 | 30.0 | 38.9 | 33.3 | 56.5 | 35.2 | 43.4 |
+| Gemini 4 Neon | 70.0 | 42.0 | 44.4 | 31.2 | 25.0 | 31.6 | 25.0 | 59.3 | 30.6 | 40.6 |
 | GPT-6 Astra | 65.4 | 38.4 | 45.5 | 27.5 | 25.6 | 40.8 | 26.7 | 58.4 | 30.0 | 40.5 |
 | Gemini 4 Argon | 62.8 | 41.2 | 37.7 | 21.7 | 28.6 | 38.7 | 30.7 | 55.3 | 34.6 | 39.9 |
 | Qwen4-Max | 72.5 | 34.5 | 43.9 | 29.3 | 27.1 | 24.4 | 22.5 | 55.2 | 29.8 | 38.2 |
@@ -92,6 +97,7 @@ New entries from the November 17 export use the scored-task denominator (`strict
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
 | **Coding Models** | | | | | | | | | | |
 | Kimi K3.1 Pro | 77.8 | 55.5 | 60.8 | 42.1 | 49.9 | 62.4 | 48.9 | 73.9 | 43.3 | 57.8 |
+| Gemini 4 Neon | 77.3 | 54.7 | 57.9 | 49.2 | 45.7 | 48.8 | 45.9 | 76.1 | 49.6 | 56.8 |
 | Gemini 4 Argon | 72.7 | 56.4 | 52.1 | 43.8 | 48.5 | 54.1 | 49.5 | 72.9 | 50.9 | 56.5 |
 | GPT-6 Astra | 74.1 | 50.2 | 56.4 | 46.9 | 43.0 | 54.0 | 48.3 | 73.7 | 53.1 | 56.1 |
 | DeepSeek V4.1 Flash | 68.8 | 51.8 | 59.4 | 34.2 | 45.9 | 52.6 | 49.0 | 72.9 | 47.9 | 56.0 |
