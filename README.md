@@ -8,6 +8,8 @@ GenOlympiad is a benchmark of 801 hard text prompts for text-to-image models. Ea
 
 ## News
 
+[2026/12/09] Added **Nano Banana 3**: **41.2 Strict / 58.0 Relaxed**
+
 [2026/11/22] Added **Gemini 4 Neon**: **40.6 Strict / 56.8 Relaxed**
 
 [2026/11/21] Added **GPT-6.2 Sol**: **33.6 Strict / 47.4 Relaxed** and **GPT-6.2 Astra**: **29.5 Strict / 41.5 Relaxed**
@@ -61,6 +63,7 @@ New entries from the November 17 export use the scored-task denominator (`strict
 | GPT 5.6 Sol | 62.2 | 33.0 | 30.4 | 17.8 | 25.0 | 24.3 | 12.5 | 55.8 | 27.2 | 33.0 |
 | PromptEnhancer | 26.9 | 21.3 | 19.8 | 6.8 | 8.3 | 16.7 | 8.9 | 15.2 | 11.0 | 15.1 |
 | **Closed-source T2I Models** | | | | | | | | | | |
+| Nano Banana 3 | 74.1 | 35.2 | 49.4 | 26.2 | 31.5 | 36.9 | 30.8 | 53.2 | 31.3 | 41.2 |
 | Nano Banana Pro | 41.5 | 27.8 | 25.6 | 10.5 | 13.1 | 17.1 | 11.2 | 38.1 | 24.4 | 23.9 |
 | GPT-Image-2.6 Sunburst | 30.9 | 26.7 | 22.7 | 15.2 | 10.5 | 16.7 | 10.0 | 11.2 | 14.6 | 17.4 |
 | Seedream 5.0 Pro | 19.0 | 24.1 | 18.9 | 2.5 | 13.8 | 10.4 | 9.9 | 20.8 | 13.7 | 15.1 |
@@ -118,6 +121,7 @@ New entries from the November 17 export use the scored-task denominator (`strict
 | GPT 5.6 Sol | 71.7 | 48.7 | 44.7 | 36.2 | 39.4 | 40.8 | 34.3 | 72.3 | 43.2 | 48.9 |
 | PromptEnhancer | 38.7 | 33.9 | 30.7 | 19.0 | 24.5 | 27.7 | 26.8 | 30.6 | 22.3 | 28.4 |
 | **Closed-source T2I Models** | | | | | | | | | | |
+| Nano Banana 3 | 81.7 | 52.0 | 64.1 | 41.4 | 49.1 | 55.7 | 50.5 | 73.5 | 50.6 | 58.0 |
 | Nano Banana Pro | 55.8 | 39.3 | 38.6 | 29.5 | 33.8 | 27.0 | 30.7 | 56.0 | 43.2 | 40.0 |
 | GPT-Image-2.6 Sunburst | 44.4 | 40.7 | 34.9 | 30.5 | 29.0 | 35.8 | 27.9 | 28.4 | 31.8 | 33.6 |
 | GPT-Image-2.5 Sunburst | 41.8 | 36.4 | 34.8 | 24.1 | 23.7 | 25.0 | 34.6 | 21.9 | 25.9 | 29.6 |
